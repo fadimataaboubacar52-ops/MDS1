@@ -1,0 +1,15 @@
+def moyenne(a, b):
+    return (a + b) / 2
+
+def permutation(a, b):
+    return b, a
+
+def puissance(a, b):
+    return a ** b
+
+a = int(input("Entrez a : "))
+b = int(input("Entrez b : "))
+
+print(moyenne(a, b))
+print(permutation(a, b))
+print(puissance(a, b))
