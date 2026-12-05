@@ -13,3 +13,11 @@ b = int(input("Entrez b : "))
 print(moyenne(a, b))
 print(permutation(a, b))
 print(puissance(a, b))
+
+import math
+
+def racine_carree(x):
+    return math.sqrt(x)
+
+print(racine_carree(16))
+print(racine_carree(25))
